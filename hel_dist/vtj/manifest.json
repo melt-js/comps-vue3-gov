@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-gov",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Gov",
+  "assetsLibrary": "MeltCompsVue3GovMaterial",
+  "components": [
+    "GovServiceCatalog",
+    "GovApprovalFlow"
+  ],
+  "material": "dfa8d40e0fd36e34/material.js",
+  "hel": "dfa8d40e0fd36e34/hel.js",
+  "umd": "dfa8d40e0fd36e34/umd.js"
+}
